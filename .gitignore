@@ -1,0 +1,31 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Datos y salidas generadas
+img_salida/
+img_pred.*
+*.xlsx
+pacientes.xlsx
+
+# Variables de entorno / credenciales
+.env
+*.env
+
+# Modelos pesados (descomentar si NO se quieren versionar)
+# *.h5
+# *.hdf5
+
+# Sistema
+Thumbs.db
+.DS_Store
+desktop.ini
